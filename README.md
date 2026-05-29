@@ -463,32 +463,6 @@ Reduzir sensibilidade:
 
 ---
 
-## 📄 LICENÇA E AUTOR
-
-**Projeto**: Espectrofotômetro com AS7341
-**Autor**: [Seu Nome]
-**Instituição**: [Sua Instituição]
-**Data**: Maio 2026
-
----
-
-## 📞 SUPORTE E CONTRIBUIÇÕES
-
-### Relatar Problemas
-1. Descrever o problema com clareza
-2. Incluir mensagens de erro do console
-3. Informar configuração de hardware
-4. Fornecer código para reproduzir o problema
-
-### Contribuições
-Sugestões e contribuições são bem-vindas!
-1. Fork do repositório
-2. Criar branch para feature
-3. Commit com mensagens descritivas
-4. Push e abrir Pull Request
-
----
-
 **Última atualização**: Maio 29, 2026
 **Versão do documento**: 1.0
 
